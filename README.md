@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Abdullah — Web apps and applied AI" width="100%">
+  <img src="assets/profile-banner.png" alt="Abdullah — AI and Full-Stack Developer" width="100%">
 </p>
 
 I build interactive web apps with React and TypeScript, and Python tools for searching documents and reviewing AI-assisted work. I'm interested in making it easy to see where an answer came from and decide what to do with it.
@@ -23,5 +23,5 @@ A browser-based review desk for fictional customer support tickets. It retrieves
 | Area | Tools |
 | --- | --- |
 | Web interfaces | React, TypeScript, JavaScript, HTML, CSS |
-| Backend and data | Python, FastAPI, Node.js, Express, SQLite, PostgreSQL |
+| Backend and data | Python, FastAPI, Node.js, Express, MongoDB, SQLite, PostgreSQL |
 | Document search and AI | SQLite FTS5, BM25 ranking, Groq |
