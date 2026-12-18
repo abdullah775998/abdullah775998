@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Abdullah — AI and Full-Stack Developer" width="100%">
+  <img src="assets/abdullah-ai-fullstack-banner.png" alt="Abdullah — AI and Full-Stack Developer" width="100%">
 </p>
 
 I build interactive web apps with React and TypeScript, and Python tools for searching documents and reviewing AI-assisted work. I'm interested in making it easy to see where an answer came from and decide what to do with it.
